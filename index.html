@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramadhan Journey</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>🌙 Ramadhan Journey</h1>
+  <button id="themeToggle">🌞 Light</button>
+</header>
+
+<main class="container">
+
+  <!-- DASHBOARD -->
+  <section class="card">
+    <h2>📅 Dashboard Aktivitas</h2>
+    <ul id="dashboardList"></ul>
+  </section>
+
+  <!-- IBADAH -->
+  <section class="card">
+    <h2>📊 Progress Ibadah</h2>
+    <div class="checklist">
+      <label><input type="checkbox" class="ibadah" value="Puasa"> Puasa</label>
+      <label><input type="checkbox" class="ibadah" value="Subuh"> Subuh</label>
+      <label><input type="checkbox" class="ibadah" value="Dzuhur"> Dzuhur</label>
+      <label><input type="checkbox" class="ibadah" value="Ashar"> Ashar</label>
+      <label><input type="checkbox" class="ibadah" value="Maghrib"> Maghrib</label>
+      <label><input type="checkbox" class="ibadah" value="Isya"> Isya</label>
+    </div>
+    <progress id="progressBar" max="6"></progress>
+    <p id="progressText"></p>
+  </section>
+
+  <!-- QURAN -->
+  <section class="card">
+    <h2>📖 Khatam Quran</h2>
+    <input type="number" id="quranInput" min="0" max="30" placeholder="Jumlah juz">
+    <button id="saveQuran">Simpan / Edit</button>
+    <progress id="quranBar" max="30"></progress>
+    <p id="quranText"></p>
+  </section>
+
+  <!-- SURAT -->
+  <section class="card">
+    <h2>📚 Tracking Surat</h2>
+    <div class="add-surat">
+      <input id="suratName" placeholder="Nama Surat">
+      <input type="number" id="suratAyat" placeholder="Ayat">
+      <input type="number" id="suratHalaman" placeholder="Halaman">
+      <button id="addSurat">Tambah</button>
+    </div>
+    <ul id="suratList"></ul>
+    <p id="ayatSummary"></p>
+    <p id="halamanSummary"></p>
+  </section>
+
+  <!-- MENU -->
+  <section class="card">
+    <h2>🍽 Menu Makan</h2>
+    <input id="sahurInput" placeholder="Menu Sahur">
+    <input id="bukaInput" placeholder="Menu Berbuka">
+    <button id="saveMenu">Simpan / Edit</button>
+    <p id="menuStatus"></p>
+  </section>
+
+  <!-- OLAHRAGA -->
+  <section class="card">
+    <h2>🏃 Olahraga</h2>
+    <select id="sportType">
+      <option value="">Pilih</option>
+      <option>Jalan santai</option>
+      <option>Stretching</option>
+      <option>Yoga</option>
+      <option>Workout</option>
+    </select>
+    <input type="number" id="sportDuration" placeholder="Menit">
+    <button id="saveSport">Simpan / Edit</button>
+    <p id="sportText"></p>
+  </section>
+
+</main>
+
+<footer>© 2026 Ramadhan Journey</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
